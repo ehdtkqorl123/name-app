@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이름 무드 영어 이름 추천기</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <p class="tag">K→EN Name Mood Mapper</p>
+        <h1>한국어 이름에 어울리는 영어 이름 찾기</h1>
+        <p class="subcopy">
+          한글 이름을 입력하면 이름의 울림과 분위기에 맞는 영어 이름과 무드 설명을 추천해 줍니다.
+        </p>
+        <form id="name-form">
+          <label for="koreanName">한국어 이름</label>
+          <div class="input-group">
+            <input
+              id="koreanName"
+              type="text"
+              name="koreanName"
+              placeholder="예) 지민, 수아, 태윤"
+              autocomplete="off"
+              required
+            />
+            <button type="submit">추천받기</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="result" id="result" hidden>
+        <p class="result-label">추천 영어 이름</p>
+        <h2 id="primary-name"></h2>
+        <p class="vibe" id="vibe"></p>
+        <p class="description" id="description"></p>
+        <ul class="alternatives" id="alternatives"></ul>
+        <button id="refresh" class="ghost">다른 감성으로 다시 추천</button>
+      </section>
+
+      <section class="tips">
+        <h3>이렇게 만들었어요</h3>
+        <ul>
+          <li>이름의 초성과 모음 조합에서 영감을 받은 간단한 규칙 기반 알고리즘</li>
+          <li>감성 태그(밝음, 고급스러움, 차분함 등)에 맞춰 큐레이션된 영어 이름 목록</li>
+          <li>입력값에 따라 항상 같은 이름을 주되, "다시 추천"으로 다른 무드도 탐험 가능</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
